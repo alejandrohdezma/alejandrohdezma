@@ -7,7 +7,7 @@ ThisBuild / excludedFiles += "docs/**"
 ThisBuild / excludedFiles += "**/*release*"
 
 lazy val `munit` = module
-  .settings(libraryDependencies += "org.scalameta" %% "munit" % "1.3.6" % Test)
+  .settings(libraryDependencies += "org.scalameta" %% "munit" % "1.3.7" % Test)
   .settings(libraryDependencies += "org.scalameta" %% "munit-scalacheck" % "1.3.1" % Test)
   .settings(libraryDependencies += "org.typelevel" %% "munit-cats-effect" % "2.2.1" % Test)
   .settings(libraryDependencies += "com.alejandrohdezma" %% "http4s-munit" % "4.0.0" % Test)
